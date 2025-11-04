@@ -1,0 +1,38 @@
+/* General body styles */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Form styling */
+form {
+  margin-bottom: 20px;
+}
+
+input[type="number"] {
+  width: 60px;
+  padding: 5px;
+  margin-right: 10px;
+}
+
+button {
+  margin-right: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* Category container styling */
+.category {
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  max-width: 300px;
+}
+
+/* Heading inside category */
+title {
+  margin-top: 0;
+  margin-bottom: 5px;
+  font-size: 1.1em;
+}
